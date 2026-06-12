@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cursor (Anysphere) — De uma ideia de quatro estudantes ao unicórnio da IA</title>
+<meta name="description" content="A história da Cursor e da Anysphere: como quatro estudantes do MIT criaram um dos editores de código com IA mais valiosos do mundo, avaliado em mais de US$29 bilhões.">
+<meta name="theme-color" content="#0A0A0A">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Cursor: A jornada de uma startup que revolucionou a programação com IA">
+<meta property="og:description" content="Uma ideia. Quatro estudantes. Uma revolução na forma de programar.">
+<meta property="og:type" content="website">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Progress bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- Mouse glow -->
+<div class="mouse-glow" id="mouseGlow"></div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <div class="logo"><span class="logo-dot"></span> Cursor / Anysphere</div>
+    <div class="nav-links">
+      <a href="#origem">A origem</a>
+      <a href="#fundadores">Fundadores</a>
+      <a href="#crescimento">Crescimento</a>
+      <a href="#unicornio">Unicórnio</a>
+      <a href="#licao">A lição</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="hero">
+  <canvas id="particles-canvas"></canvas>
+  <svg class="hero-lines" viewBox="0 0 1200 800" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#3ECF8E"/>
+        <stop offset="100%" stop-color="#2DD4BF"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#lineGrad)" stroke-width="1" opacity="0.5">
+      <path d="M0,100 C300,200 600,0 1200,150"/>
+      <path d="M0,400 C400,300 800,500 1200,350"/>
+      <path d="M0,700 C300,600 900,800 1200,650"/>
+      <line x1="100" y1="0" x2="100" y2="800"/>
+      <line x1="1100" y1="0" x2="1100" y2="800"/>
+    </g>
+    <g fill="#3ECF8E">
+      <circle cx="100" cy="100" r="3"/>
+      <circle cx="1100" cy="350" r="3"/>
+      <circle cx="600" cy="0" r="3"/>
+    </g>
+  </svg>
+
+  <div class="container hero-content">
+    <div class="hero-badge"><span class="pulse"></span> A história da Anysphere, criadora do Cursor</div>
+    <h1>Cursor: como quatro estudantes transformaram uma ideia em uma das <span class="accent">startups de IA mais valiosas</span> do mundo</h1>
+    <p>De um projeto de garagem em São Francisco a um editor de código usado por times de engenharia em todo o planeta — esta é a jornada da Anysphere, a empresa por trás do Cursor.</p>
+    <div class="hero-actions">
+      <a href="#origem" class="btn btn-primary">
+        Explorar a jornada
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span>Role para começar</span>
+    <span class="line"></span>
+  </div>
+</header>
+
+<!-- ================= SEÇÃO 1 — O INÍCIO ================= -->
+<section class="section-pad origin" id="origem">
+  <div class="container">
+    <div class="origin-grid">
+      <div class="origin-text reveal-left">
+        <span class="eyebrow">Capítulo 01</span>
+        <p class="section-question">Qual é o nome da empresa?</p>
+        <h2 class="section-title">Anysphere: a empresa por trás do Cursor</h2>
+        <p>O Cursor é o produto — o editor de código com inteligência artificial que se tornou referência entre desenvolvedores. Mas, por trás dele, está a <strong style="color:#fff">Anysphere</strong>, a startup fundada para repensar como o software é construído na era da IA.</p>
+        <p>Tudo começou em 2022, quando um pequeno grupo de amigos — a maioria recém-saída ou ainda ligada ao <strong style="color:#fff">MIT</strong> — se mudou para <strong style="color:#fff">São Francisco</strong> com uma convicção simples: a forma como escrevemos código estava prestes a mudar para sempre, e os editores tradicionais não estavam preparados para essa mudança.</p>
+        <p>Sem grandes investidores, sem escritório chique e sem um produto definido, eles alugaram um apartamento, montaram algumas mesas e começaram a programar — literalmente — o futuro da programação.</p>
+        <div class="origin-tags">
+          <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Fundação em 2022</span>
+          <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1114 0c0 3.5-3 7-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> São Francisco, EUA</span>
+          <span class="tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg> Origem no MIT</span>
+        </div>
+      </div>
+      <div class="origin-visual reveal-right">
+        <div class="origin-orb">
+          <span class="origin-orb-icon">{ }</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 2 — OS FUNDADORES ================= -->
+<section class="section-pad" id="fundadores">
+  <div class="container">
+    <div class="center reveal" style="margin-bottom:3.5rem;">
+      <span class="eyebrow">Capítulo 02</span>
+      <h2 class="section-title">As pessoas por trás da ideia</h2>
+      <p class="section-lead mx-auto">Quatro mentes, uma visão em comum: construir as ferramentas de programação que eles mesmos gostariam de usar.</p>
+    </div>
+    <div class="founders-row">
+      <div class="founder-card glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="founder-avatar">MT</div>
+        <h3>Michael Truell</h3>
+        <p class="founder-role">CEO &amp; Cofundador</p>
+        <p>Liderou a visão do produto: criar um editor pensado, desde a base, para um mundo onde IA e desenvolvedores trabalham lado a lado.</p>
+      </div>
+      <div class="founder-card glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="founder-avatar">SA</div>
+        <h3>Sualeh Asif</h3>
+        <p class="founder-role">Cofundador</p>
+        <p>Focado em transformar modelos de linguagem em assistentes capazes de entender projetos inteiros, não apenas linhas isoladas.</p>
+      </div>
+      <div class="founder-card glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="founder-avatar">AS</div>
+        <h3>Aman Sanger</h3>
+        <p class="founder-role">Cofundador</p>
+        <p>Trouxe a obsessão por desempenho e escala — essencial para que o Cursor funcionasse em bases de código gigantescas.</p>
+      </div>
+      <div class="founder-card glass-card reveal delay-4">
+        <div class="glow"></div>
+        <div class="founder-avatar">AL</div>
+        <h3>Arvid Lunnemark</h3>
+        <p class="founder-role">Cofundador</p>
+        <p>Responsável por boa parte da engenharia que conecta IA, editor e fluxo de trabalho de forma fluida e natural.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 3 — A OPORTUNIDADE ================= -->
+<section class="section-pad opportunity">
+  <div class="container">
+    <div class="opportunity-grid">
+      <div class="reveal-left">
+        <span class="eyebrow">Capítulo 03</span>
+        <p class="section-question">Como surgiu a ideia?</p>
+        <h2 class="section-title">Os IDEs não foram feitos para a era da IA</h2>
+        <p style="color:var(--gray-soft); font-size:1.02rem; max-width:520px;">Os fundadores perceberam algo simples, mas poderoso: editores de código como conhecemos foram desenhados décadas atrás, para humanos digitarem cada caractere sozinhos.</p>
+        <p style="color:var(--gray-soft); font-size:1.02rem; max-width:520px; margin-top:1rem;">Com o avanço dos grandes modelos de linguagem, ficou claro que a IA poderia entender contexto, sugerir trechos inteiros e até reescrever arquivos — mas as ferramentas existentes só conseguiam "colar" a IA por fora, como uma extensão.</p>
+        <p style="color:var(--gray-soft); font-size:1.02rem; max-width:520px; margin-top:1rem;">A oportunidade era clara: construir um editor <em>nativo de IA</em>, desde o primeiro commit.</p>
+      </div>
+      <div class="reveal-right">
+        <div class="opportunity-illustration">
+          <div class="code-window">
+            <div class="code-header"><span></span><span></span><span></span></div>
+            <div class="code-body">
+<span class="kw">function</span> <span class="fn">calcularTotal</span>(itens) {<br>
+&nbsp;&nbsp;<span class="kw">return</span> itens.reduce((soma, item) <span class="kw">=></span> {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">return</span> soma + item.preco * item.qtd;<br>
+&nbsp;&nbsp;}, 0);<span class="cursor-line"></span><br>
+}
+            </div>
+          </div>
+          <div class="ai-suggestion">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 1-4.5 4.5 1 6L12 16l-5.5 3.5 1-6L3 9l6-1z"/></svg>
+            IA sugere: aplicar desconto e formatar como moeda?
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 4 — O PROBLEMA ================= -->
+<section class="section-pad" id="problema">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3rem;">
+      <span class="eyebrow">Capítulo 04</span>
+      <p class="section-question">Qual problema eles queriam resolver?</p>
+      <h2 class="section-title">Programar consumia tempo demais com coisas que não importavam</h2>
+      <p class="section-lead">Antes de qualquer linha de código do Cursor, havia uma lista clara de dores que os próprios fundadores sentiam todos os dias.</p>
+    </div>
+    <div class="problems-grid">
+      <div class="problem-card glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+        </div>
+        <h3>Código repetitivo</h3>
+        <p>Boilerplates, padrões e pequenas variações que se repetem centenas de vezes em um projeto — e que deveriam ser automáticas.</p>
+      </div>
+      <div class="problem-card glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+        </div>
+        <h3>Baixa produtividade</h3>
+        <p>Horas perdidas alternando entre documentação, terminal, navegador e editor só para entender "como" fazer algo simples.</p>
+      </div>
+      <div class="problem-card glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        </div>
+        <h3>Projetos grandes, navegação difícil</h3>
+        <p>Em bases de código com milhares de arquivos, encontrar onde mudar algo — e entender o impacto — vira um trabalho em si.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 5 — O PIVÔ ================= -->
+<section class="section-pad pivot" id="pivo">
+  <div class="container">
+    <div class="reveal center" style="margin-bottom:3.5rem;">
+      <span class="eyebrow">Capítulo 05</span>
+      <p class="section-question">O Cursor sempre foi assim?</p>
+      <h2 class="section-title">Não. O Cursor é resultado de várias tentativas</h2>
+      <p class="section-lead mx-auto">Como em toda grande história de startup, o caminho até o produto final passou por experimentos, becos sem saída e uma mudança de direção decisiva.</p>
+    </div>
+    <div class="vtimeline">
+      <div class="vtimeline-item reveal-left">
+        <span class="vtimeline-dot"></span>
+        <span class="vtag">Ideia inicial</span>
+        <h3>Ferramentas gerais de produtividade com IA</h3>
+        <p>Os primeiros experimentos exploravam como modelos de linguagem poderiam ajudar em tarefas de produtividade no dia a dia — algo amplo, sem foco específico em programadores.</p>
+      </div>
+      <div class="vtimeline-item reveal-left">
+        <span class="vtimeline-dot"></span>
+        <span class="vtag">Tentativas e aprendizados</span>
+        <h3>Protótipos que não decolaram</h3>
+        <p>Várias dessas ideias iniciais tiveram pouca tração. Os usuários gostavam da tecnologia, mas não havia um problema urgente o suficiente para mudar hábitos.</p>
+      </div>
+      <div class="vtimeline-item reveal-left">
+        <span class="vtimeline-dot"></span>
+        <span class="vtag">O ponto de virada</span>
+        <h3>Voltar para o que eles conheciam melhor: código</h3>
+        <p>O time percebeu que o problema mais urgente — e mais próximo deles mesmos — estava na própria experiência de programar. Foi o momento de mudar de direção.</p>
+      </div>
+      <div class="vtimeline-item reveal-left">
+        <span class="vtimeline-dot"></span>
+        <span class="vtag">Foco definido</span>
+        <h3>Construir o editor, não apenas um plugin</h3>
+        <p>Em vez de criar mais uma extensão para ferramentas existentes, a decisão foi construir um editor completo, com IA integrada ao núcleo da experiência. Nascia o Cursor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 6 — DESAFIOS ================= -->
+<section class="section-pad" id="desafios">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3rem;">
+      <span class="eyebrow">Capítulo 06</span>
+      <p class="section-question">Quais foram as dificuldades?</p>
+      <h2 class="section-title">Construir um editor é fácil. Fazer milhões de pessoas confiarem nele, não.</h2>
+    </div>
+    <div class="challenges-grid">
+      <div class="challenge-card glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="challenge-number">01</div>
+        <h3>Concorrência forte</h3>
+        <p>Disputar espaço com editores estabelecidos e gigantes de tecnologia que também investiam pesado em IA para programação.</p>
+      </div>
+      <div class="challenge-card glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="challenge-number">02</div>
+        <h3>Escalabilidade</h3>
+        <p>Garantir respostas rápidas e precisas de IA mesmo em projetos com milhões de linhas de código, sem travar a experiência.</p>
+      </div>
+      <div class="challenge-card glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="challenge-number">03</div>
+        <h3>Convencer desenvolvedores</h3>
+        <p>Programadores são exigentes e desconfiados de "mais uma ferramenta de IA". Ganhar essa confiança exigiu produto excepcional.</p>
+      </div>
+      <div class="challenge-card glass-card reveal delay-4">
+        <div class="glow"></div>
+        <div class="challenge-number">04</div>
+        <h3>Crescimento rápido</h3>
+        <p>Escalar time, infraestrutura e suporte no mesmo ritmo em que a base de usuários explodia — sem perder qualidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 7 — CRESCIMENTO ================= -->
+<section class="section-pad growth" id="crescimento">
+  <div class="container">
+    <div class="reveal center" style="margin-bottom:4rem;">
+      <span class="eyebrow">Capítulo 07</span>
+      <h2 class="section-title">Uma explosão de crescimento</h2>
+      <p class="section-lead mx-auto">Em poucos anos, a Anysphere saiu de um apartamento em São Francisco para se tornar um dos nomes mais comentados do mundo da IA.</p>
+    </div>
+
+    <div class="growth-timeline">
+      <div class="growth-item reveal delay-1">
+        <span class="growth-dot"></span>
+        <div class="growth-year">2022</div>
+        <p>Fundação da Anysphere por um pequeno grupo de amigos vindos do MIT, em São Francisco.</p>
+      </div>
+      <div class="growth-item reveal delay-2">
+        <span class="growth-dot"></span>
+        <div class="growth-year">2023</div>
+        <p>Lançamento público do Cursor, atraindo os primeiros desenvolvedores apaixonados pela ideia de programar com IA.</p>
+      </div>
+      <div class="growth-item reveal delay-3">
+        <span class="growth-dot"></span>
+        <div class="growth-year">2024</div>
+        <p>Crescimento global acelerado, com equipes de engenharia em todo o mundo adotando o Cursor no dia a dia.</p>
+      </div>
+      <div class="growth-item reveal delay-4">
+        <span class="growth-dot"></span>
+        <div class="growth-year">2025</div>
+        <p>Avaliação de mercado supera <strong style="color:#fff">US$ 29 bilhões</strong>, consolidando o Cursor como um unicórnio global.</p>
+      </div>
+    </div>
+
+    <div class="counters">
+      <div class="reveal delay-1">
+        <div class="counter-value" data-target="4" data-suffix="">0</div>
+        <div class="counter-label">Fundadores visionários</div>
+      </div>
+      <div class="reveal delay-2">
+        <div class="counter-value" data-target="29" data-prefix="US$ " data-suffix=" bi">0</div>
+        <div class="counter-label">Avaliação de mercado</div>
+      </div>
+      <div class="reveal delay-3">
+        <div class="counter-value" data-target="2022" data-suffix="">0</div>
+        <div class="counter-label">Ano de fundação</div>
+      </div>
+      <div class="reveal delay-4">
+        <div class="counter-value" data-target="100" data-suffix="%">0</div>
+        <div class="counter-label">Foco em desenvolvedores</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 8 — EVOLUÇÃO DO PRODUTO ================= -->
+<section class="section-pad evolution" id="evolucao">
+  <div class="container">
+    <div class="reveal center" style="margin-bottom:3.5rem;">
+      <span class="eyebrow">Capítulo 08</span>
+      <h2 class="section-title">A evolução do produto</h2>
+      <p class="section-lead mx-auto">O Cursor não nasceu como um "agente autônomo". Ele foi se transformando, etapa por etapa, conforme a tecnologia — e a ambição do time — avançava.</p>
+    </div>
+
+    <div class="evolution-flow">
+      <div class="evolution-step reveal-left">
+        <div class="ev-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+        </div>
+        <div>
+          <h3>Editor simples</h3>
+          <p>Um ponto de partida funcional: editar e visualizar código, como qualquer editor de texto.</p>
+        </div>
+      </div>
+      <div class="evolution-connector"></div>
+
+      <div class="evolution-step reveal-left">
+        <div class="ev-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 1-4.5 4.5 1 6L12 16l-5.5 3.5 1-6L3 9l6-1z"/></svg>
+        </div>
+        <div>
+          <h3>Assistente de IA</h3>
+          <p>A IA passa a sugerir trechos de código e responder perguntas sobre o projeto, lado a lado com o desenvolvedor.</p>
+        </div>
+      </div>
+      <div class="evolution-connector"></div>
+
+      <div class="evolution-step reveal-left">
+        <div class="ev-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+        </div>
+        <div>
+          <h3>Editor inteligente</h3>
+          <p>A IA entende o contexto de arquivos inteiros e do projeto, propondo edições completas e coerentes.</p>
+        </div>
+      </div>
+      <div class="evolution-connector"></div>
+
+      <div class="evolution-step reveal-left">
+        <div class="ev-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.2 4.2l2.8 2.8M17 17l2.8 2.8M1 12h4M19 12h4M4.2 19.8L7 17M17 7l2.8-2.8"/></svg>
+        </div>
+        <div>
+          <h3>Agente autônomo</h3>
+          <p>O Cursor passa a executar tarefas completas de forma autônoma: planejar, escrever, testar e ajustar código — com o desenvolvedor no comando.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 9 — UNICÓRNIO ================= -->
+<section class="section-pad unicorn" id="unicornio">
+  <div class="unicorn-glow"></div>
+  <div class="container">
+    <div class="reveal-scale">
+      <span class="eyebrow">Capítulo 09</span>
+      <h2>De Startup a <span>Unicórnio</span></h2>
+      <p class="unicorn-sub">Em poucos anos, a Anysphere deixou de ser um time de quatro amigos programando em um apartamento para se tornar uma das empresas de IA mais valiosas do mundo.</p>
+    </div>
+    <div class="unicorn-stats">
+      <div class="unicorn-stat glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="value">US$ 29 bi+</div>
+        <div class="label">Avaliação de mercado em 2025</div>
+      </div>
+      <div class="unicorn-stat glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="value">Milhões</div>
+        <div class="label">de desenvolvedores usando o Cursor</div>
+      </div>
+      <div class="unicorn-stat glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="value">Empresas líderes</div>
+        <div class="label">de tecnologia adotando a ferramenta no dia a dia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 10 — CURIOSIDADES ================= -->
+<section class="section-pad" id="curiosidades">
+  <div class="container">
+    <div class="reveal center" style="margin-bottom:3rem;">
+      <span class="eyebrow">Capítulo 10</span>
+      <h2 class="section-title">Curiosidades sobre a jornada</h2>
+    </div>
+    <div class="facts-grid">
+      <div class="fact-card glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="fact-emoji">🎓</div>
+        <h3>Raízes acadêmicas</h3>
+        <p>Boa parte do time veio do mesmo ambiente acadêmico no MIT, onde discutiam ideias sobre o futuro da programação muito antes de fundar a empresa.</p>
+      </div>
+      <div class="fact-card glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="fact-emoji">🏠</div>
+        <h3>Começo enxuto</h3>
+        <p>Como muitas startups icônicas do Vale do Silício, os primeiros meses de trabalho aconteceram em um apartamento, sem estrutura de escritório tradicional.</p>
+      </div>
+      <div class="fact-card glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="fact-emoji">⚡</div>
+        <h3>Crescimento acelerado</h3>
+        <p>O salto de uma ideia em estágio inicial para uma avaliação multibilionária aconteceu em um período extremamente curto, mesmo para padrões de startups de IA.</p>
+      </div>
+      <div class="fact-card glass-card reveal delay-1">
+        <div class="glow"></div>
+        <div class="fact-emoji">🧠</div>
+        <h3>Produto como prova de conceito</h3>
+        <p>O próprio Cursor foi, em grande parte, construído usando o Cursor — a equipe testava e refinava a ferramenta no seu próprio fluxo de trabalho diário.</p>
+      </div>
+      <div class="fact-card glass-card reveal delay-2">
+        <div class="glow"></div>
+        <div class="fact-emoji">🌍</div>
+        <h3>Adoção global</h3>
+        <p>Apesar de nascer em São Francisco, o Cursor rapidamente ganhou usuários em times de engenharia de diferentes países e fusos horários.</p>
+      </div>
+      <div class="fact-card glass-card reveal delay-3">
+        <div class="glow"></div>
+        <div class="fact-emoji">🔁</div>
+        <h3>Iteração constante</h3>
+        <p>A cada nova versão, o produto incorporava feedback direto de desenvolvedores, reforçando o ciclo de evolução contínua descrito na seção anterior.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEÇÃO 11 — LIÇÃO FINAL ================= -->
+<section class="lesson" id="licao">
+  <div class="lesson-bg" id="lessonBg"></div>
+  <div class="lesson-content reveal-scale">
+    <span class="eyebrow">Capítulo 11 · A lição</span>
+    <p class="lesson-quote">"As maiores empresas <span class="hl">não surgem necessariamente</span> da primeira ideia. Elas surgem da capacidade de <span class="hl">aprender, adaptar e persistir</span>."</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-quote reveal">
+      <p>"Uma ideia. Quatro estudantes. <span class="hl">Uma revolução na forma de programar.</span>"</p>
+    </div>
+
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-dot"></span> Cursor / Anysphere</div>
+        <p>Esta página conta a trajetória da Anysphere e do Cursor como uma narrativa de empreendedorismo: da fundação em São Francisco, em 2022, até se tornar um dos editores de código com IA mais valiosos do mundo, avaliado em mais de US$ 29 bilhões em 2025.</p>
+      </div>
+      <div class="footer-col">
+        <h4>A jornada</h4>
+        <a href="#origem">O início</a>
+        <a href="#fundadores">Os fundadores</a>
+        <a href="#pivo">O pivô</a>
+        <a href="#crescimento">Crescimento</a>
+      </div>
+      <div class="footer-col">
+        <h4>Destaques</h4>
+        <a href="#evolucao">Evolução do produto</a>
+        <a href="#unicornio">Unicórnio</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#licao">A lição final</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 — Página institucional não-oficial sobre a história da Cursor / Anysphere.</span>
+      <span>Feita com HTML, CSS &amp; JavaScript puro.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
